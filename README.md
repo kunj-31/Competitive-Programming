@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/kunj-31/Competitive-Programming/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/kunj-31/Competitive-Programming/tree/master/0739-daily-temperatures) |
 | [0881-boats-to-save-people](https://github.com/kunj-31/Competitive-Programming/tree/master/0881-boats-to-save-people) |
+| [0904-fruit-into-baskets](https://github.com/kunj-31/Competitive-Programming/tree/master/0904-fruit-into-baskets) |
 | [0948-bag-of-tokens](https://github.com/kunj-31/Competitive-Programming/tree/master/0948-bag-of-tokens) |
 | [0977-squares-of-a-sorted-array](https://github.com/kunj-31/Competitive-Programming/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/kunj-31/Competitive-Programming/tree/master/1004-max-consecutive-ones-iii) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/kunj-31/Competitive-Programming/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kunj-31/Competitive-Programming/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/kunj-31/Competitive-Programming/tree/master/0268-missing-number) |
+| [0904-fruit-into-baskets](https://github.com/kunj-31/Competitive-Programming/tree/master/0904-fruit-into-baskets) |
 ## Sorting
 |  |
 | ------- |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/kunj-31/Competitive-Programming/tree/master/0209-minimum-size-subarray-sum) |
+| [0904-fruit-into-baskets](https://github.com/kunj-31/Competitive-Programming/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/kunj-31/Competitive-Programming/tree/master/1004-max-consecutive-ones-iii) |
 ## Prefix Sum
 |  |
