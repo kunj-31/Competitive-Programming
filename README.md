@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/kunj-31/Competitive-Programming/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/kunj-31/Competitive-Programming/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kunj-31/Competitive-Programming/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/kunj-31/Competitive-Programming/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/kunj-31/Competitive-Programming/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/kunj-31/Competitive-Programming/tree/master/0217-contains-duplicate) |
 | [0260-single-number-iii](https://github.com/kunj-31/Competitive-Programming/tree/master/0260-single-number-iii) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/kunj-31/Competitive-Programming/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/kunj-31/Competitive-Programming/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kunj-31/Competitive-Programming/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/kunj-31/Competitive-Programming/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/kunj-31/Competitive-Programming/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/kunj-31/Competitive-Programming/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/kunj-31/Competitive-Programming/tree/master/0455-assign-cookies) |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0069-sqrtx](https://github.com/kunj-31/Competitive-Programming/tree/master/0069-sqrtx) |
 | [0172-factorial-trailing-zeroes](https://github.com/kunj-31/Competitive-Programming/tree/master/0172-factorial-trailing-zeroes) |
+| [0189-rotate-array](https://github.com/kunj-31/Competitive-Programming/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/kunj-31/Competitive-Programming/tree/master/0268-missing-number) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/kunj-31/Competitive-Programming/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Bit Manipulation
